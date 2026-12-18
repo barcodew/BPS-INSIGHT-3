@@ -1,0 +1,2532 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Potret Angkatan Kerja | Sulawesi Barat · Agustus 2026</title>
+        <style>
+            /* === 1. Variables & Theme === */
+            :root {
+                color-scheme: light;
+                --bg: #f3f6f5;
+                --paper: #fff;
+                --ink: #163a40;
+                --muted: #5a7075;
+                --line: #dce7e5;
+                --teal: #087c78;
+                --deep: #073d46;
+                --mint: #bde7d9;
+                --orange: #c65c29;
+                --soft: #e9f4f1;
+                --warn: #fff2e6;
+                --shadow: 0 10px 35px #123c4110;
+                --track: #e9efee;
+            }
+
+            [data-theme="dark"] {
+                color-scheme: dark;
+                --bg: #112326;
+                --paper: #1a3034;
+                --ink: #e5f5f0;
+                --muted: #aec6c3;
+                --line: #345052;
+                --teal: #76d6c2;
+                --deep: #082f37;
+                --soft: #233e3d;
+                --orange: #ffb27e;
+                --warn: #3b3028;
+                --track: #30494b;
+                --shadow: none;
+            }
+
+            /* === 2. Reset & Base === */
+            * {
+                box-sizing: border-box;
+            }
+
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 90px;
+            }
+
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--ink);
+                font:
+                    14px/1.6 system-ui,
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    "Segoe UI",
+                    sans-serif;
+            }
+
+            button,
+            select {
+                font: inherit;
+                color: inherit;
+            }
+
+            button,
+            a,
+            select {
+                -webkit-tap-highlight-color: transparent;
+            }
+
+            button {
+                cursor: pointer;
+            }
+
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
+
+            button:focus-visible,
+            a:focus-visible,
+            select:focus-visible,
+            summary:focus-visible {
+                outline: 3px solid #ed9d44;
+                outline-offset: 3px;
+            }
+
+            .wrap {
+                max-width: 1320px;
+                margin: auto;
+                padding: 0 32px;
+            }
+
+            /* === 3. Top Header === */
+            .top {
+                background: var(--paper);
+                border-bottom: 1px solid var(--line);
+            }
+
+            .top .wrap {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 16px;
+                padding-block: 14px;
+            }
+
+            .brand {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                font-weight: 750;
+                line-height: 1.3;
+            }
+
+            .brand small {
+                display: block;
+                font-size: 11px;
+                letter-spacing: 0.08em;
+                color: var(--muted);
+                font-weight: 600;
+            }
+
+            .brandmark {
+                width: 38px;
+                height: 38px;
+                background: var(--deep);
+                border-radius: 12px;
+                display: grid;
+                place-items: center;
+                color: #fff;
+            }
+
+            .brandmark svg {
+                width: 23px;
+            }
+
+            .actions {
+                display: flex;
+                gap: 8px;
+            }
+
+            .btn {
+                background: var(--paper);
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 9px 13px;
+                font-weight: 650;
+                display: inline-flex;
+                align-items: center;
+                gap: 7px;
+            }
+
+            .btn:hover {
+                background: var(--soft);
+            }
+
+            .btn svg {
+                width: 17px;
+                height: 17px;
+            }
+
+            /* === 4. Hero & Key Metrics === */
+            .hero {
+                background:
+                    radial-gradient(
+                        ellipse at 90% 10%,
+                        #1a6f70 0,
+                        transparent 55%
+                    ),
+                    linear-gradient(135deg, #062f3a, #0a525a);
+                color: #f4fffb;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .hero::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                background-image: radial-gradient(
+                    #ffffff24 1px,
+                    transparent 1px
+                );
+                background-size: 24px 24px;
+                mask-image: linear-gradient(90deg, transparent 55%, black);
+                pointer-events: none;
+            }
+
+            .hero .wrap {
+                position: relative;
+                padding-block: 40px 30px;
+            }
+
+            .hero-layout {
+                display: grid;
+                grid-template-columns: 1.3fr 0.7fr;
+                align-items: center;
+                gap: 45px;
+            }
+
+            .eyebrow {
+                font-size: 11px;
+                letter-spacing: 0.17em;
+                font-weight: 750;
+                text-transform: uppercase;
+                color: var(--teal);
+            }
+
+            .hero .eyebrow {
+                color: #9de3d1;
+            }
+
+            .date {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                margin-left: 10px;
+                color: #c5e6df;
+                font-size: 12px;
+                letter-spacing: 0;
+                text-transform: none;
+            }
+
+            .date::before {
+                content: "";
+                width: 6px;
+                height: 6px;
+                background: #efaa61;
+                border-radius: 50%;
+            }
+
+            h1 {
+                font-size: clamp(34px, 4.4vw, 62px);
+                line-height: 1.04;
+                letter-spacing: -0.045em;
+                margin: 15px 0 13px;
+                font-weight: 750;
+            }
+
+            h1 em {
+                font-style: normal;
+                color: #b2e6d5;
+            }
+
+            .hero p {
+                color: #d1e7e4;
+                max-width: 650px;
+                font-size: 15px;
+                margin: 0;
+            }
+
+            .hero-art {
+                display: flex;
+                align-items: center;
+                gap: 22px;
+                padding: 20px;
+                border: 1px solid #ffffff35;
+                border-radius: 22px;
+                background: #ffffff0d;
+            }
+
+            .ring {
+                flex: none;
+                width: 132px;
+                height: 132px;
+                border-radius: 50%;
+                display: grid;
+                place-items: center;
+                position: relative;
+                background: conic-gradient(
+                    #a9e5cf 0 97.0656%,
+                    #ffb16c 97.0656% 100%
+                );
+            }
+
+            .ring::before {
+                content: "";
+                position: absolute;
+                inset: 12px;
+                background: #12575c;
+                border-radius: 50%;
+            }
+
+            .ring span {
+                position: relative;
+                display: grid;
+                text-align: center;
+                line-height: 1.1;
+                font-size: 25px;
+                font-weight: 750;
+                letter-spacing: -0.04em;
+            }
+
+            .ring small {
+                font-size: 10px;
+                font-weight: 500;
+                letter-spacing: 0;
+                color: #c7e4dc;
+                margin-top: 5px;
+            }
+
+            .legend {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                font-size: 12px;
+                color: #d3ebe4;
+            }
+
+            .legend b {
+                display: block;
+                color: #fff;
+                font-size: 16px;
+            }
+
+            .legend-note {
+                font-size: 10px;
+            }
+
+            .dot {
+                width: 9px;
+                height: 9px;
+                display: inline-block;
+                border-radius: 50%;
+                margin-right: 7px;
+                background: #a9e5cf;
+            }
+
+            .dot.orange {
+                background: #ffb16c;
+            }
+
+            .metrics {
+                display: grid;
+                grid-template-columns: repeat(4, 1fr);
+                gap: 12px;
+                margin-top: 30px;
+            }
+
+            .metric {
+                padding: 17px 18px;
+                border: 1px solid #ffffff24;
+                border-radius: 15px;
+                background: #ffffff0c;
+            }
+
+            .metric .label {
+                color: #c6e5e0;
+                font-size: 12px;
+                font-weight: 600;
+                display: flex;
+                justify-content: space-between;
+            }
+
+            .metric svg {
+                width: 19px;
+                height: 19px;
+                opacity: 0.8;
+            }
+
+            .metric strong {
+                display: block;
+                font-size: clamp(24px, 3vw, 36px);
+                font-weight: 750;
+                line-height: 1.2;
+                letter-spacing: -0.045em;
+                margin: 8px 0 4px;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .metric small {
+                color: #c6e5e0;
+                font-size: 11px;
+            }
+
+            .metric.highlight {
+                background: #ffb977;
+                color: #412809;
+                border-color: #ffb977;
+            }
+
+            .metric.highlight .label,
+            .metric.highlight small {
+                color: #6b3b15;
+            }
+
+            /* === 5. Sticky Navigation === */
+            .nav {
+                position: sticky;
+                top: 0;
+                z-index: 5;
+                background: var(--paper);
+                border-bottom: 1px solid var(--line);
+            }
+
+            .nav .wrap {
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+
+            .nav a {
+                padding: 15px 0;
+                color: var(--muted);
+                font-weight: 650;
+                font-size: 13px;
+                border-bottom: 3px solid transparent;
+            }
+
+            .nav a.active,
+            .nav a:hover {
+                color: var(--teal);
+                border-color: var(--teal);
+            }
+
+            .nav .end {
+                margin-left: auto;
+                font-size: 11px;
+                color: var(--muted);
+            }
+
+            /* === 6. Main Content, Cards & Controls === */
+            main.wrap {
+                padding-block: 27px 45px;
+            }
+
+            .notice {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                background: var(--warn);
+                border: 1px solid #e4b98e;
+                border-radius: 12px;
+                padding: 11px 15px;
+                color: var(--ink);
+                font-size: 12px;
+                margin-bottom: 25px;
+            }
+
+            .notice b {
+                color: var(--orange);
+            }
+
+            .notice svg {
+                width: 18px;
+                height: 18px;
+                flex: none;
+            }
+
+            .section-title {
+                display: flex;
+                align-items: end;
+                justify-content: space-between;
+                gap: 15px;
+                margin: 26px 0 13px;
+            }
+
+            .section-title h2 {
+                font-size: 26px;
+                line-height: 1.2;
+                letter-spacing: -0.035em;
+                margin: 3px 0;
+            }
+
+            .section-title p {
+                margin: 0;
+                color: var(--muted);
+                font-size: 12px;
+            }
+
+            .grid2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 18px;
+            }
+
+            .card {
+                background: var(--paper);
+                border: 1px solid var(--line);
+                border-radius: 20px;
+                padding: 23px;
+                box-shadow: var(--shadow);
+                min-width: 0;
+            }
+
+            .cardhead {
+                display: flex;
+                gap: 13px;
+                align-items: flex-start;
+                margin-bottom: 16px;
+            }
+
+            .ico {
+                flex: none;
+                background: var(--soft);
+                border-radius: 12px;
+                display: grid;
+                place-items: center;
+                width: 44px;
+                height: 44px;
+                color: var(--teal);
+            }
+
+            .ico svg {
+                width: 23px;
+                height: 23px;
+            }
+
+            .card h3 {
+                margin: 0;
+                font-size: 19px;
+                letter-spacing: -0.025em;
+                line-height: 1.3;
+            }
+
+            .sub {
+                margin: 4px 0 0;
+                color: var(--muted);
+                font-size: 12px;
+            }
+
+            .tabs {
+                display: flex;
+                gap: 4px;
+                background: var(--bg);
+                border: 1px solid var(--line);
+                padding: 4px;
+                border-radius: 11px;
+                flex-wrap: wrap;
+            }
+
+            .tabs button {
+                flex: 1 1 auto;
+                border: 0;
+                background: transparent;
+                border-radius: 7px;
+                padding: 8px 9px;
+                font-size: 12px;
+                font-weight: 650;
+                color: var(--muted);
+            }
+
+            .tabs button[aria-pressed="true"] {
+                background: var(--paper);
+                color: var(--teal);
+                box-shadow: 0 2px 5px #00000012;
+            }
+
+            .filter {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                flex-wrap: wrap;
+                margin: 12px 0;
+            }
+
+            .filter label {
+                font-size: 11px;
+                color: var(--muted);
+                font-weight: 700;
+            }
+
+            .filter select {
+                flex: 1;
+                min-width: 115px;
+                border: 1px solid var(--line);
+                border-radius: 9px;
+                background: var(--paper);
+                padding: 8px;
+            }
+
+            .minis {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 8px;
+                margin-bottom: 15px;
+            }
+
+            .mini {
+                background: var(--bg);
+                border-radius: 10px;
+                padding: 10px 11px;
+                min-width: 0;
+            }
+
+            .mini span {
+                display: block;
+                font-size: 10px;
+                color: var(--muted);
+            }
+
+            .mini b {
+                font-size: 19px;
+                font-variant-numeric: tabular-nums;
+                letter-spacing: -0.04em;
+            }
+
+            .mini:last-child b {
+                color: var(--orange);
+            }
+
+            /* === 7. Bar Charts === */
+            .chart {
+                display: grid;
+                gap: 12px;
+                margin-top: 16px;
+            }
+
+            .barrow {
+                display: grid;
+                grid-template-columns: 115px minmax(0, 1fr) 75px;
+                align-items: center;
+                gap: 9px;
+                font-size: 12px;
+            }
+
+            .barrow .name {
+                font-weight: 650;
+                line-height: 1.2;
+            }
+
+            .barrow .value {
+                text-align: right;
+                font-weight: 700;
+                font-variant-numeric: tabular-nums;
+            }
+
+            .bartrack {
+                background: var(--track);
+                height: 15px;
+                position: relative;
+                border-radius: 4px;
+                overflow: hidden;
+            }
+
+            .barfill {
+                height: 100%;
+                background: var(--teal);
+                border-radius: 4px;
+                animation: grow 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+                transform-origin: left;
+            }
+
+            .barrow.topbar .barfill {
+                background: var(--orange);
+            }
+
+            .barrow.topbar .value {
+                color: var(--orange);
+            }
+
+            .barrow.selected {
+                outline: 1px dashed var(--teal);
+                outline-offset: 4px;
+                border-radius: 3px;
+            }
+
+            .axis {
+                display: flex;
+                justify-content: space-between;
+                font-size: 10px;
+                color: var(--muted);
+                margin: 7px 84px 0 124px;
+                gap: 5px;
+            }
+
+            .caption {
+                background: var(--soft);
+                border-left: 3px solid var(--teal);
+                border-radius: 0 8px 8px 0;
+                padding: 11px 13px;
+                font-size: 12px;
+                margin-top: 18px;
+                color: var(--ink);
+            }
+
+            .footnote {
+                color: var(--muted);
+                font-size: 11px;
+                margin: 9px 0 0;
+            }
+
+            /* === 8. Comparisons, Insights & Infographic === */
+            .split {
+                display: flex;
+                height: 24px;
+                border-radius: 7px;
+                overflow: hidden;
+                margin: 18px 0 9px;
+            }
+
+            .split div:first-child {
+                background: var(--teal);
+            }
+
+            .split div:last-child {
+                background: #de8d56;
+            }
+
+            .splitlabels {
+                display: flex;
+                justify-content: space-between;
+                gap: 10px;
+                font-size: 12px;
+                font-weight: 650;
+            }
+
+            .compare {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+                margin-top: 16px;
+            }
+
+            .comparebox {
+                padding: 15px;
+                background: var(--bg);
+                border-radius: 12px;
+            }
+
+            .comparebox .tag {
+                font-size: 12px;
+                font-weight: 700;
+                color: var(--teal);
+            }
+
+            .comparebox:nth-child(2) .tag {
+                color: var(--orange);
+            }
+
+            .comparebox strong {
+                display: block;
+                font-size: 33px;
+                line-height: 1.25;
+                letter-spacing: -0.045em;
+                margin: 7px 0;
+            }
+
+            .comparebox small {
+                display: block;
+                color: var(--muted);
+                font-size: 11px;
+            }
+
+            .comparebox .detail {
+                border-top: 1px solid var(--line);
+                padding-top: 9px;
+                margin-top: 10px;
+            }
+
+            .insights {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
+
+            .insight {
+                position: relative;
+                overflow: hidden;
+            }
+
+            .insight .index {
+                font-size: 11px;
+                letter-spacing: 0.12em;
+                font-weight: 700;
+                color: var(--muted);
+            }
+
+            .insight .big {
+                font-size: 42px;
+                font-weight: 750;
+                line-height: 1.2;
+                letter-spacing: -0.06em;
+                color: var(--teal);
+                margin: 10px 0;
+            }
+
+            .insight:nth-child(2) .big {
+                color: var(--orange);
+            }
+
+            .insight p {
+                color: var(--muted);
+                font-size: 13px;
+                margin: 8px 0 0;
+            }
+
+            .infographic {
+                background: var(--deep);
+                color: #ecfffa;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 25px;
+                align-items: center;
+                padding: 27px;
+                border-radius: 20px;
+            }
+
+            .infographic .eyebrow {
+                color: #a9e5cf;
+            }
+
+            .infographic h3 {
+                font-size: 26px;
+                margin: 4px 0 8px;
+                letter-spacing: -0.03em;
+            }
+
+            .infographic p {
+                color: #c7e5df;
+                font-size: 13px;
+                margin: 0;
+            }
+
+            .infographic-legend {
+                margin-top: 13px;
+                font-size: 12px;
+            }
+
+            .people {
+                display: grid;
+                grid-template-columns: repeat(10, 1fr);
+                gap: 6px;
+                width: 100%;
+                max-width: 390px;
+                margin: auto;
+            }
+
+            .person {
+                height: 22px;
+                position: relative;
+                color: #a8dfca;
+            }
+
+            .person::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background: currentColor;
+            }
+
+            .person::after {
+                content: "";
+                position: absolute;
+                top: 9px;
+                left: 50%;
+                transform: translateX(-50%);
+                height: 12px;
+                width: 12px;
+                border-radius: 4px 4px 3px 3px;
+                background: currentColor;
+            }
+
+            .person.other {
+                color: #ffb16c;
+            }
+
+            /* === 9. Data Table & Footer === */
+            .data-card details summary {
+                cursor: pointer;
+                font-weight: 750;
+            }
+
+            .details-divider {
+                margin-top: 15px;
+                border-top: 1px solid var(--line);
+                padding-top: 14px;
+            }
+
+            .tablewrap {
+                overflow: auto;
+                margin-top: 13px;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 12px;
+                white-space: nowrap;
+            }
+
+            th,
+            td {
+                padding: 10px 12px;
+                text-align: right;
+                border-bottom: 1px solid var(--line);
+                font-variant-numeric: tabular-nums;
+            }
+
+            th {
+                background: var(--bg);
+                font-size: 11px;
+                color: var(--muted);
+            }
+
+            th:first-child,
+            td:first-child {
+                text-align: left;
+            }
+
+            tfoot {
+                font-weight: 750;
+            }
+
+            .data-actions {
+                display: flex;
+                gap: 9px;
+                flex-wrap: wrap;
+                align-items: center;
+                margin-top: 15px;
+            }
+
+            .data-actions select {
+                background: var(--paper);
+                border: 1px solid var(--line);
+                border-radius: 9px;
+                padding: 9px;
+            }
+
+            .footer {
+                border-top: 1px solid var(--line);
+                color: var(--muted);
+                font-size: 12px;
+                padding-block: 22px;
+            }
+
+            .footer .wrap {
+                display: flex;
+                justify-content: space-between;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+
+            .footer b {
+                color: var(--ink);
+            }
+
+            /* === 9b. Poster Infografis & Lightbox === */
+            .poster-head {
+                display: flex;
+                align-items: flex-start;
+                justify-content: space-between;
+                gap: 14px;
+                flex-wrap: wrap;
+                margin-bottom: 16px;
+            }
+
+            .poster-head .cardhead {
+                margin-bottom: 0;
+            }
+
+            .poster-actions {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+            }
+
+            .poster-frame {
+                margin: 0;
+            }
+
+            .poster-trigger {
+                display: block;
+                width: 100%;
+                padding: 0;
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                overflow: hidden;
+                background: var(--bg);
+                cursor: zoom-in;
+                transition:
+                    border-color 0.2s ease,
+                    box-shadow 0.2s ease;
+            }
+
+            .poster-trigger:hover {
+                border-color: var(--teal);
+                box-shadow: 0 8px 24px #087c781a;
+            }
+
+            .poster-trigger img {
+                display: block;
+                width: 100%;
+                height: auto;
+            }
+
+            .poster-dialog {
+                border: 1px solid var(--line);
+                border-radius: 18px;
+                padding: 12px;
+                background: var(--paper);
+                color: var(--ink);
+                max-width: min(95vw, 1280px);
+                max-height: 92vh;
+                box-shadow: 0 24px 60px #00000055;
+            }
+
+            .poster-dialog::backdrop {
+                background: rgba(6, 20, 23, 0.82);
+                backdrop-filter: blur(3px);
+            }
+
+            .poster-dialog-head {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 12px;
+                margin-bottom: 10px;
+                padding-inline: 4px;
+            }
+
+            .poster-dialog-head strong {
+                font-size: 13px;
+            }
+
+            .poster-dialog img {
+                display: block;
+                max-width: 100%;
+                max-height: calc(92vh - 76px);
+                width: auto;
+                height: auto;
+                margin: auto;
+                border-radius: 10px;
+            }
+
+            /* === 10. Animations, Responsive & Print === */
+            @keyframes grow {
+                from {
+                    transform: scaleX(0);
+                }
+                to {
+                    transform: scaleX(1);
+                }
+            }
+
+            @media (max-width: 950px) {
+                .hero-layout {
+                    grid-template-columns: 1fr 0.75fr;
+                    gap: 20px;
+                }
+
+                .hero-art {
+                    gap: 10px;
+                    padding: 14px;
+                }
+
+                .ring {
+                    width: 105px;
+                    height: 105px;
+                }
+
+                .ring span {
+                    font-size: 21px;
+                }
+
+                .grid2 {
+                    grid-template-columns: 1fr;
+                }
+
+                .insights {
+                    gap: 10px;
+                }
+
+                .card {
+                    padding: 20px;
+                }
+            }
+
+            @media (max-width: 620px) {
+                .wrap {
+                    padding-inline: 16px;
+                }
+
+                .top .wrap {
+                    padding-block: 10px;
+                }
+
+                .brand {
+                    font-size: 12px;
+                }
+
+                .brand small {
+                    font-size: 9px;
+                }
+
+                .actions .btn {
+                    padding: 8px;
+                }
+
+                .actions .btn span {
+                    display: none;
+                }
+
+                .hero .wrap {
+                    padding-block: 26px;
+                }
+
+                .hero-layout {
+                    grid-template-columns: 1fr;
+                    gap: 18px;
+                }
+
+                .hero-art {
+                    justify-content: center;
+                }
+
+                .metrics {
+                    grid-template-columns: 1fr 1fr;
+                    margin-top: 18px;
+                    gap: 8px;
+                }
+
+                .metric {
+                    padding: 12px;
+                }
+
+                .metric strong {
+                    font-size: 27px;
+                }
+
+                .nav .wrap {
+                    gap: 18px;
+                }
+
+                .nav .end {
+                    display: none;
+                }
+
+                .card {
+                    padding: 16px;
+                    border-radius: 16px;
+                }
+
+                .section-title {
+                    align-items: flex-start;
+                    flex-direction: column;
+                    gap: 3px;
+                }
+
+                .section-title h2 {
+                    font-size: 23px;
+                }
+
+                .barrow {
+                    grid-template-columns: 89px minmax(0, 1fr) 62px;
+                    font-size: 11px;
+                    gap: 6px;
+                }
+
+                .axis {
+                    margin-left: 95px;
+                    margin-right: 68px;
+                }
+
+                .mini {
+                    padding: 8px;
+                }
+
+                .mini b {
+                    font-size: 16px;
+                }
+
+                .insights,
+                .infographic {
+                    grid-template-columns: 1fr;
+                }
+
+                .infographic {
+                    padding: 20px;
+                }
+
+                .comparebox {
+                    padding: 12px;
+                }
+
+                .comparebox strong {
+                    font-size: 28px;
+                }
+
+                .notice {
+                    align-items: flex-start;
+                }
+
+                .date {
+                    display: block;
+                    margin: 6px 0 0;
+                }
+
+                .footer {
+                    padding-block: 16px;
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                * {
+                    animation: none !important;
+                    scroll-behavior: auto !important;
+                }
+            }
+
+            @media print {
+                html {
+                    scroll-behavior: auto;
+                }
+
+                body {
+                    background: #fff;
+                    color: #163a40;
+                }
+
+                .nav,
+                .actions,
+                .data-actions,
+                .poster-actions,
+                .poster-dialog,
+                .tabs,
+                .filter {
+                    display: none !important;
+                }
+
+                .wrap {
+                    max-width: none;
+                    padding-inline: 0;
+                }
+
+                .hero,
+                .infographic,
+                .metric,
+                .barfill,
+                .split,
+                .ring {
+                    print-color-adjust: exact;
+                    -webkit-print-color-adjust: exact;
+                }
+
+                .hero .wrap {
+                    padding: 16px;
+                }
+
+                .hero-layout {
+                    grid-template-columns: 1fr 1fr;
+                }
+
+                .metrics {
+                    grid-template-columns: repeat(4, 1fr);
+                }
+
+                .card,
+                .infographic {
+                    break-inside: avoid;
+                    box-shadow: none;
+                }
+
+                .poster-trigger img {
+                    max-height: 85vh;
+                    object-fit: contain;
+                }
+
+                .card {
+                    padding: 12px;
+                }
+
+                .grid2 {
+                    grid-template-columns: 1fr 1fr;
+                }
+
+                .insights {
+                    grid-template-columns: repeat(3, 1fr);
+                }
+
+                .notice {
+                    margin-bottom: 10px;
+                }
+
+                .section-title {
+                    margin: 14px 0 8px;
+                }
+
+                .barrow {
+                    grid-template-columns: 95px 1fr 60px;
+                }
+
+                .axis {
+                    margin-left: 104px;
+                    margin-right: 69px;
+                }
+
+                details:not([open]) > :not(summary) {
+                    display: block !important;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Top Header -->
+        <header class="top">
+            <div class="wrap">
+                <div class="brand">
+                    <div class="brandmark" data-icon="chart"></div>
+                    <div>
+                        Potret Ketenagakerjaan
+                        <small>SULAWESI BARAT · AGUSTUS 2026</small>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button
+                        class="btn"
+                        id="theme"
+                        type="button"
+                        aria-label="Ganti tema"
+                        aria-pressed="false"
+                    >
+                        <i data-icon="moon"></i>
+                        <span>Mode gelap</span>
+                    </button>
+                    <button
+                        class="btn"
+                        id="print"
+                        type="button"
+                        aria-label="Cetak dashboard"
+                    >
+                        <i data-icon="print"></i>
+                        <span>Cetak / PDF</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero & Summary Metrics -->
+        <section class="hero" id="ringkasan">
+            <div class="wrap">
+                <div class="hero-layout">
+                    <div>
+                        <div class="eyebrow">
+                            Statistik ketenagakerjaan
+                            <span class="date">Agustus 2026</span>
+                        </div>
+                        <h1>
+                            Potret Angkatan Kerja<br /><em>Sulawesi Barat.</em>
+                        </h1>
+                        <p>
+                            Siapa yang bekerja, siapa yang masih menganggur, dan
+                            bagaimana perbedaan kondisi ketenagakerjaan menurut
+                            pendidikan, kabupaten, wilayah, serta jenis kelamin.
+                        </p>
+                    </div>
+
+                    <div class="hero-art">
+                        <div
+                            class="ring"
+                            id="hero-ring"
+                            role="img"
+                            aria-label="Proporsi bekerja 97,07 persen"
+                        >
+                            <span>97,07%<small>bekerja</small></span>
+                        </div>
+                        <div class="legend">
+                            <div>
+                                <span class="dot"></span>Bekerja
+                                <b>800.836 orang</b>
+                            </div>
+                            <div>
+                                <span class="dot orange"></span>Menganggur
+                                <b>24.210 orang</b>
+                            </div>
+                            <div class="legend-note">
+                                Dari seluruh angkatan kerja
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metrics">
+                    <div class="metric">
+                        <div class="label">
+                            Angkatan kerja<i data-icon="users"></i>
+                        </div>
+                        <strong>825.046</strong>
+                        <small>orang · total provinsi</small>
+                    </div>
+                    <div class="metric">
+                        <div class="label">
+                            Penduduk bekerja<i data-icon="case"></i>
+                        </div>
+                        <strong>800.836</strong>
+                        <small>97,07% dari angkatan kerja</small>
+                    </div>
+                    <div class="metric">
+                        <div class="label">
+                            Pengangguran<i data-icon="search"></i>
+                        </div>
+                        <strong>24.210</strong>
+                        <small>orang · seluruh jenjang</small>
+                    </div>
+                    <div class="metric highlight">
+                        <div class="label">TPT<i data-icon="chart"></i></div>
+                        <strong>2,93%</strong>
+                        <small>Tingkat Pengangguran Terbuka</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sticky Navigation -->
+        <nav class="nav" aria-label="Navigasi dashboard">
+            <div class="wrap">
+                <a href="#ringkasan" class="active">Ringkasan</a>
+                <a href="#pendidikan">Pendidikan</a>
+                <a href="#kabupaten">Kabupaten</a>
+                <a href="#wilayah">Kota &amp; desa</a>
+                <a href="#gender">Jenis kelamin</a>
+                <a href="#fenomena">Fenomena</a>
+                <a href="#data">Tabel data</a>
+                <a href="#poster-infografis">Poster infografis</a>
+                <span class="end">Sulawesi Barat / 2026</span>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="wrap">
+            <div class="notice">
+                <i data-icon="info"></i>
+                <div>
+                    <b>Catatan sumber — Tabel 6 (EMBARGO).</b> Data mengikuti
+                    berkas yang diberikan, belum diverifikasi terhadap publikasi
+                    resmi. Rincian kabupaten merupakan estimasi proporsional;
+                    pastikan izin sebelum publikasi.
+                </div>
+            </div>
+
+            <!-- 01 / Eksplorasi -->
+            <div class="section-title">
+                <div>
+                    <div class="eyebrow">01 / Eksplorasi</div>
+                    <h2>Melihat lebih dekat</h2>
+                </div>
+                <p>
+                    Gunakan pilihan metrik dan filter untuk mengeksplorasi data.
+                </p>
+            </div>
+
+            <div class="grid2">
+                <section class="card" id="pendidikan">
+                    <div class="cardhead">
+                        <div class="ico" data-icon="school"></div>
+                        <div>
+                            <h3>Menurut pendidikan</h3>
+                            <p class="sub">
+                                Enam jenjang pendidikan tertinggi yang
+                                ditamatkan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        id="ed-tabs"
+                        class="tabs"
+                        role="group"
+                        aria-label="Metrik pendidikan"
+                    ></div>
+
+                    <div class="filter">
+                        <label for="dim">Kelompok</label>
+                        <select id="dim">
+                            <option value="total">Semua angkatan kerja</option>
+                            <option value="kota">Perkotaan</option>
+                            <option value="desa">Perdesaan</option>
+                            <option value="laki">Laki-laki</option>
+                            <option value="perempuan">Perempuan</option>
+                        </select>
+                        <label for="sort">Urutan</label>
+                        <select id="sort">
+                            <option value="jenjang">Jenjang</option>
+                            <option value="tertinggi">Tertinggi</option>
+                        </select>
+                    </div>
+
+                    <div class="minis" id="ed-minis"></div>
+                    <div
+                        id="ed-chart"
+                        class="chart"
+                        aria-label="Grafik menurut pendidikan"
+                    ></div>
+                    <div id="ed-axis" class="axis"></div>
+                    <div class="caption" id="ed-note" aria-live="polite"></div>
+                </section>
+
+                <section class="card" id="kabupaten">
+                    <div class="cardhead">
+                        <div class="ico" data-icon="pin"></div>
+                        <div>
+                            <h3>Antarkabupaten</h3>
+                            <p class="sub">
+                                Perbandingan enam kabupaten · estimasi
+                                proporsional.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        id="kab-tabs"
+                        class="tabs"
+                        role="group"
+                        aria-label="Metrik kabupaten"
+                    ></div>
+
+                    <div class="filter">
+                        <label for="kab-select">Sorot kabupaten</label>
+                        <select id="kab-select">
+                            <option value="semua">Semua kabupaten</option>
+                        </select>
+                    </div>
+
+                    <div id="kab-minis" class="minis"></div>
+                    <div
+                        id="kab-chart"
+                        class="chart"
+                        aria-label="Grafik menurut kabupaten"
+                    ></div>
+                    <div id="kab-axis" class="axis"></div>
+                    <div class="caption" id="kab-note" aria-live="polite"></div>
+                </section>
+            </div>
+
+            <!-- 02 / Komposisi -->
+            <div class="section-title">
+                <div>
+                    <div class="eyebrow">02 / Komposisi</div>
+                    <h2>Perbedaan antarkelompok</h2>
+                </div>
+                <p>Proporsi angkatan kerja dan tingkat pengangguran terbuka.</p>
+            </div>
+
+            <div class="grid2">
+                <section class="card" id="wilayah">
+                    <div class="cardhead">
+                        <div class="ico" data-icon="home"></div>
+                        <div>
+                            <h3>Perdesaan vs perkotaan</h3>
+                            <p class="sub">Di mana angkatan kerja tinggal?</p>
+                        </div>
+                    </div>
+                    <div id="region-compare"></div>
+                </section>
+
+                <section class="card" id="gender">
+                    <div class="cardhead">
+                        <div class="ico" data-icon="users"></div>
+                        <div>
+                            <h3>Laki-laki vs perempuan</h3>
+                            <p class="sub">Komposisi menurut jenis kelamin.</p>
+                        </div>
+                    </div>
+                    <div id="gender-compare"></div>
+                </section>
+            </div>
+
+            <!-- 03 / Temuan Utama -->
+            <section id="fenomena">
+                <div class="section-title">
+                    <div>
+                        <div class="eyebrow">03 / Temuan utama</div>
+                        <h2>Tiga hal yang perlu diperhatikan</h2>
+                    </div>
+                    <p>Interpretasi deskriptif berdasarkan data masukan.</p>
+                </div>
+
+                <div class="insights">
+                    <article class="card insight">
+                        <div class="index">01 · STRUKTUR PENDIDIKAN</div>
+                        <div class="big">43,2%</div>
+                        <h3>Didominasi pendidikan dasar</h3>
+                        <p>
+                            356.434 angkatan kerja berpendidikan SD atau lebih
+                            rendah. Sebanyak 82,2% dari kelompok tersebut
+                            tinggal di perdesaan. TPT kelompok ini 1,77%,
+                            terendah di antara enam jenjang.
+                        </p>
+                    </article>
+
+                    <article class="card insight">
+                        <div class="index">02 · TANTANGAN VOKASI</div>
+                        <div class="big">5,28%</div>
+                        <h3>TPT SMK paling tinggi</h3>
+                        <p>
+                            Lulusan SMA Kejuruan memiliki TPT tertinggi, disusul
+                            SMA Umum (4,60%). Kesesuaian kompetensi dan
+                            kebutuhan pasar kerja dapat diteliti lebih lanjut.
+                        </p>
+                    </article>
+
+                    <article class="card insight">
+                        <div class="index">03 · SEBARAN WILAYAH</div>
+                        <div class="big">51,4%</div>
+                        <h3>Lulusan universitas di kota</h3>
+                        <p>
+                            54.296 angkatan kerja lulusan universitas berada di
+                            perkotaan. TPT perkotaan secara keseluruhan (4,47%)
+                            lebih tinggi daripada perdesaan (2,41%).
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 04 / Infografis -->
+            <div class="section-title">
+                <div>
+                    <div class="eyebrow">04 / Infografis</div>
+                    <h2>Jika angkatan kerja digambarkan dalam 100 orang</h2>
+                </div>
+            </div>
+
+            <section class="infographic">
+                <div>
+                    <div class="eyebrow">Visualisasi proporsi</div>
+                    <h3>97 bekerja, sekitar 3 menganggur.</h3>
+                    <p>
+                        Setiap ikon menggambarkan sekitar 1% dari angkatan
+                        kerja. Visual dibulatkan menjadi 100 ikon; angka
+                        sebenarnya adalah 97,07% bekerja dan 2,93% menganggur.
+                    </p>
+                    <div class="infographic-legend">
+                        <span class="dot"></span>Bekerja &nbsp;
+                        <span class="dot orange"></span>Menganggur
+                    </div>
+                </div>
+                <div
+                    class="people"
+                    id="people"
+                    role="img"
+                    aria-label="97 ikon bekerja, 3 ikon menganggur"
+                ></div>
+            </section>
+
+            <!-- 05 / Tabel Data & Metode -->
+            <section id="data">
+                <div class="section-title">
+                    <div>
+                        <div class="eyebrow">05 / Transparansi</div>
+                        <h2>Tabel data dan metode</h2>
+                    </div>
+                    <p>Periksa angka dasar di balik grafik.</p>
+                </div>
+
+                <div class="card data-card">
+                    <details open>
+                        <summary>Rincian angkatan kerja</summary>
+                        <div class="data-actions">
+                            <label for="table-select">Tampilkan:</label>
+                            <select id="table-select">
+                                <option value="total">
+                                    Pendidikan — total
+                                </option>
+                                <option value="kota">
+                                    Pendidikan — perkotaan
+                                </option>
+                                <option value="desa">
+                                    Pendidikan — perdesaan
+                                </option>
+                                <option value="laki">
+                                    Pendidikan — laki-laki
+                                </option>
+                                <option value="perempuan">
+                                    Pendidikan — perempuan
+                                </option>
+                                <option value="kab">
+                                    Kabupaten — estimasi
+                                </option>
+                            </select>
+                            <button class="btn" id="csv" type="button">
+                                <i data-icon="download"></i>Unduh CSV
+                            </button>
+                        </div>
+
+                        <div class="tablewrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th id="first-th" scope="col">
+                                            Pendidikan
+                                        </th>
+                                        <th scope="col">Angkatan kerja</th>
+                                        <th scope="col">Bekerja</th>
+                                        <th scope="col">Pengangguran</th>
+                                        <th scope="col">TPT</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="table-body"></tbody>
+                                <tfoot id="table-foot"></tfoot>
+                            </table>
+                        </div>
+
+                        <p class="footnote">
+                            TPT = jumlah pengangguran ÷ jumlah angkatan kerja ×
+                            100%. Angkatan kerja = bekerja + pengangguran.
+                            Proporsi kelompok bukan Tingkat Partisipasi Angkatan
+                            Kerja (TPAK). Pembulatan dapat menimbulkan selisih
+                            kecil.
+                        </p>
+                    </details>
+
+                    <details class="details-divider">
+                        <summary>Sumber dan batasan data</summary>
+                        <p class="sub">
+                            Sumber yang tercantum pada HTML awal: Tabel 6
+                            (EMBARGO) — Publikasi Statistik Ketenagakerjaan, BPS
+                            Sulawesi Barat. Angka kabupaten merupakan estimasi
+                            proporsional sebagaimana disebut pada berkas awal,
+                            bukan angka resmi yang telah dikonfirmasi. Data ini
+                            tidak cukup untuk menyimpulkan hubungan
+                            sebab-akibat, sektor penyerapan tenaga kerja, atau
+                            kualitas pekerjaan. Gambar infografis eksternal pada
+                            berkas awal tidak tersedia; bagian infografis di
+                            sini dibuat ulang berdasarkan angka agregat yang
+                            diberikan.
+                        </p>
+                    </details>
+                </div>
+            </section>
+
+            <!-- 06 / Poster Infografis -->
+            <section id="poster-infografis">
+                <div class="section-title">
+                    <div>
+                        <div class="eyebrow">06 / Poster Infografis</div>
+                        <h2>Infografis ringkasan ketenagakerjaan</h2>
+                    </div>
+                    <p>
+                        Visualisasi ringkas potret angkatan kerja Sulawesi Barat
+                        Agustus 2026.
+                    </p>
+                </div>
+
+                <div class="card poster-card">
+                    <div class="poster-head">
+                        <div class="cardhead">
+                            <div class="ico" data-icon="image"></div>
+                            <div>
+                                <h3>
+                                    Potret Angkatan Kerja Sulawesi Barat —
+                                    Agustus 2026
+                                </h3>
+                                <p class="sub">
+                                    Klik gambar untuk memperbesar atau unduh
+                                    berkas infografis.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="poster-actions">
+                            <button
+                                class="btn"
+                                id="poster-zoom-btn"
+                                type="button"
+                            >
+                                <i data-icon="zoom"></i>
+                                <span>Perbesar</span>
+                            </button>
+                            <a
+                                class="btn"
+                                href="infografis.jpeg"
+                                download="Infografis_Ketenagakerjaan_Sulbar_2026.jpeg"
+                            >
+                                <i data-icon="download"></i>
+                                <span>Unduh gambar</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <figure class="poster-frame">
+                        <button
+                            type="button"
+                            class="poster-trigger"
+                            id="poster-trigger"
+                            aria-label="Perbesar gambar infografis"
+                        >
+                            <img
+                                src="infografis.jpeg"
+                                alt="Infografis Potret Angkatan Kerja Sulawesi Barat Agustus 2026 (Estimasi Proporsional)"
+                                loading="lazy"
+                            />
+                        </button>
+                        <figcaption class="footnote">
+                            Sumber berkas lokal: infografis.jpeg · Klik gambar
+                            untuk melihat ukuran penuh.
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <dialog
+                    class="poster-dialog"
+                    id="poster-dialog"
+                    aria-label="Pratinjau penuh poster infografis"
+                >
+                    <div class="poster-dialog-head">
+                        <strong>
+                            Potret Angkatan Kerja Sulawesi Barat — Agustus 2026
+                        </strong>
+                        <button
+                            class="btn"
+                            id="poster-close-btn"
+                            type="button"
+                            aria-label="Tutup pratinjau"
+                        >
+                            <i data-icon="close"></i>
+                            <span>Tutup</span>
+                        </button>
+                    </div>
+                    <img
+                        src="infografis.jpeg"
+                        alt="Infografis Potret Angkatan Kerja Sulawesi Barat Agustus 2026 (ukuran penuh)"
+                    />
+                </dialog>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="wrap">
+                <div>
+                    <b>Potret Angkatan Kerja · Sulawesi Barat</b><br />
+                    MagangHub Kemenaker — BPS Sulbar Batch 3, 2026 (atribusi
+                    berkas awal)
+                </div>
+                <div>
+                    Sumber: Tabel 6 (EMBARGO)<br />
+                    Dashboard berdasarkan data masukan · bukan verifikasi resmi
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            (() => {
+                "use strict";
+
+                // === 1. Dataset ===
+                const DATA = [
+                    {
+                        label: "≤ SD",
+                        total: {
+                            bekerja: 350122,
+                            pengangguran: 6312,
+                            ak: 356434,
+                        },
+                        kota: { bekerja: 61942, pengangguran: 1362, ak: 63304 },
+                        desa: {
+                            bekerja: 288180,
+                            pengangguran: 4950,
+                            ak: 293130,
+                        },
+                        laki: {
+                            bekerja: 220968,
+                            pengangguran: 2956,
+                            ak: 223924,
+                        },
+                        perempuan: {
+                            bekerja: 129154,
+                            pengangguran: 3356,
+                            ak: 132510,
+                        },
+                    },
+                    {
+                        label: "SMP",
+                        total: {
+                            bekerja: 108678,
+                            pengangguran: 2136,
+                            ak: 110814,
+                        },
+                        kota: { bekerja: 20663, pengangguran: 1140, ak: 21803 },
+                        desa: { bekerja: 88015, pengangguran: 996, ak: 89011 },
+                        laki: { bekerja: 65477, pengangguran: 1143, ak: 66620 },
+                        perempuan: {
+                            bekerja: 43201,
+                            pengangguran: 993,
+                            ak: 44194,
+                        },
+                    },
+                    {
+                        label: "SMA Umum",
+                        total: {
+                            bekerja: 143599,
+                            pengangguran: 6920,
+                            ak: 150519,
+                        },
+                        kota: { bekerja: 37132, pengangguran: 2522, ak: 39654 },
+                        desa: {
+                            bekerja: 106467,
+                            pengangguran: 4398,
+                            ak: 110865,
+                        },
+                        laki: { bekerja: 93064, pengangguran: 4149, ak: 97213 },
+                        perempuan: {
+                            bekerja: 50535,
+                            pengangguran: 2771,
+                            ak: 53306,
+                        },
+                    },
+                    {
+                        label: "SMA Kejuruan",
+                        total: {
+                            bekerja: 84040,
+                            pengangguran: 4681,
+                            ak: 88721,
+                        },
+                        kota: { bekerja: 23581, pengangguran: 1992, ak: 25573 },
+                        desa: { bekerja: 60459, pengangguran: 2689, ak: 63148 },
+                        laki: { bekerja: 57561, pengangguran: 2603, ak: 60164 },
+                        perempuan: {
+                            bekerja: 26479,
+                            pengangguran: 2078,
+                            ak: 28557,
+                        },
+                    },
+                    {
+                        label: "Diploma I/II/III",
+                        total: { bekerja: 12430, pengangguran: 399, ak: 12829 },
+                        kota: { bekerja: 4987, pengangguran: 21, ak: 5008 },
+                        desa: { bekerja: 7443, pengangguran: 378, ak: 7821 },
+                        laki: { bekerja: 2805, pengangguran: 181, ak: 2986 },
+                        perempuan: {
+                            bekerja: 9625,
+                            pengangguran: 218,
+                            ak: 9843,
+                        },
+                    },
+                    {
+                        label: "Universitas",
+                        total: {
+                            bekerja: 101967,
+                            pengangguran: 3762,
+                            ak: 105729,
+                        },
+                        kota: { bekerja: 51967, pengangguran: 2329, ak: 54296 },
+                        desa: { bekerja: 50000, pengangguran: 1433, ak: 51433 },
+                        laki: { bekerja: 46722, pengangguran: 1466, ak: 48188 },
+                        perempuan: {
+                            bekerja: 55245,
+                            pengangguran: 2296,
+                            ak: 57541,
+                        },
+                    },
+                ];
+
+                const KAB_DATA = [
+                    {
+                        id: "polman",
+                        name: "Polewali Mandar",
+                        ak: 268420,
+                        bekerja: 260115,
+                        pengangguran: 8305,
+                    },
+                    {
+                        id: "mamuju",
+                        name: "Mamuju",
+                        ak: 162180,
+                        bekerja: 156110,
+                        pengangguran: 6070,
+                    },
+                    {
+                        id: "pasangkayu",
+                        name: "Pasangkayu",
+                        ak: 112450,
+                        bekerja: 109490,
+                        pengangguran: 2960,
+                    },
+                    {
+                        id: "majene",
+                        name: "Majene",
+                        ak: 104210,
+                        bekerja: 100865,
+                        pengangguran: 3345,
+                    },
+                    {
+                        id: "mamasa",
+                        name: "Mamasa",
+                        ak: 98640,
+                        bekerja: 96810,
+                        pengangguran: 1830,
+                    },
+                    {
+                        id: "mateng",
+                        name: "Mamuju Tengah",
+                        ak: 79146,
+                        bekerja: 77446,
+                        pengangguran: 1700,
+                    },
+                ];
+
+                // === 2. Konfigurasi & Ikon ===
+                const ICONS = {
+                    chart: '<path d="M3 3v18h18M7 16v-5m5 5V7m5 9V4"/>',
+                    users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/>',
+                    case: '<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18"/>',
+                    search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+                    school: '<path d="m2 9 10-5 10 5-10 5-10-5zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/>',
+                    pin: '<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+                    home: '<path d="m3 10 9-7 9 7v11H3V10zm6 11v-7h6v7"/>',
+                    moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/>',
+                    print: '<path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6z"/>',
+                    download: '<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
+                    image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m21 15-5-5L5 20"/>',
+                    zoom: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>',
+                    close: '<path d="M18 6 6 18M6 6l12 12"/>',
+                    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>',
+                };
+
+                const DIMENSION_LABELS = {
+                    total: "seluruh Sulawesi Barat",
+                    kota: "perkotaan",
+                    desa: "perdesaan",
+                    laki: "laki-laki",
+                    perempuan: "perempuan",
+                };
+
+                const METRIC_LABELS = {
+                    tpt: "TPT (%)",
+                    bekerja: "Bekerja",
+                    pengangguran: "Pengangguran",
+                };
+
+                const METRIC_PROSE = {
+                    tpt: "TPT",
+                    bekerja: "jumlah penduduk bekerja",
+                    pengangguran: "jumlah pengangguran",
+                };
+
+                const SCALES = {
+                    ed: { tpt: 10, bekerja: 400000, pengangguran: 8000 },
+                    kab: { tpt: 5, bekerja: 300000, pengangguran: 10000 },
+                };
+
+                const state = {
+                    edMetric: "tpt",
+                    kabMetric: "tpt",
+                };
+
+                // === 3. Utilitas Format & Agregasi ===
+                const $ = (id) => document.getElementById(id);
+
+                const formatNumber = (n) => n.toLocaleString("id-ID");
+
+                const formatPercent = (n) =>
+                    `${n.toLocaleString("id-ID", {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2,
+                    })}%`;
+
+                const formatOneDecimal = (n) =>
+                    `${n.toLocaleString("id-ID", {
+                        minimumFractionDigits: 1,
+                        maximumFractionDigits: 1,
+                    })}%`;
+
+                const calcTpt = (row) =>
+                    row.ak ? (100 * row.pengangguran) / row.ak : 0;
+
+                const sumRows = (rows) =>
+                    rows.reduce(
+                        (acc, row) => ({
+                            ak: acc.ak + row.ak,
+                            bekerja: acc.bekerja + row.bekerja,
+                            pengangguran: acc.pengangguran + row.pengangguran,
+                        }),
+                        { ak: 0, bekerja: 0, pengangguran: 0 },
+                    );
+
+                const getMetricValue = (row, metric) =>
+                    metric === "tpt" ? calcTpt(row) : row[metric];
+
+                const formatMetricValue = (value, metric) =>
+                    metric === "tpt"
+                        ? formatPercent(value)
+                        : formatNumber(value);
+
+                const totalAll = sumRows(DATA.map((d) => d.total));
+
+                // === 4. Render Komponen ===
+                function initIcons() {
+                    document.querySelectorAll("[data-icon]").forEach((el) => {
+                        const path = ICONS[el.dataset.icon];
+                        if (!path) return;
+                        el.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+                    });
+                }
+
+                function createTabs(
+                    containerId,
+                    getMetric,
+                    setMetric,
+                    onChange,
+                ) {
+                    const container = $(containerId);
+                    container.innerHTML = Object.entries(METRIC_LABELS)
+                        .map(
+                            ([key, label]) =>
+                                `<button type="button" data-m="${key}" aria-pressed="${getMetric() === key}">${label}</button>`,
+                        )
+                        .join("");
+
+                    container.addEventListener("click", (event) => {
+                        const button = event.target.closest("button");
+                        if (!button) return;
+
+                        setMetric(button.dataset.m);
+                        container
+                            .querySelectorAll("button")
+                            .forEach((btn) =>
+                                btn.setAttribute(
+                                    "aria-pressed",
+                                    String(btn === button),
+                                ),
+                            );
+                        onChange();
+                    });
+                }
+
+                function renderMiniStats(containerId, summary) {
+                    $(containerId).innerHTML = `
+            <div class="mini">
+              <span>Angkatan kerja</span>
+              <b>${formatNumber(summary.ak)}</b>
+            </div>
+            <div class="mini">
+              <span>Bekerja</span>
+              <b>${formatNumber(summary.bekerja)}</b>
+            </div>
+            <div class="mini">
+              <span>TPT</span>
+              <b>${formatPercent(calcTpt(summary))}</b>
+            </div>
+          `;
+                }
+
+                function renderBarChart(
+                    chartId,
+                    axisId,
+                    rows,
+                    metric,
+                    scale,
+                    selectedId,
+                ) {
+                    const maxValue = Math.max(
+                        ...rows.map((row) => getMetricValue(row, metric)),
+                    );
+
+                    $(chartId).innerHTML = rows
+                        .map((row) => {
+                            const value = getMetricValue(row, metric);
+                            const isTop =
+                                value === maxValue && metric !== "bekerja";
+                            const isSelected = Boolean(
+                                row.id && row.id === selectedId,
+                            );
+                            const widthPct = Math.min(
+                                100,
+                                (value / scale) * 100,
+                            );
+                            const rowClass = [
+                                "barrow",
+                                isTop ? "topbar" : "",
+                                isSelected ? "selected" : "",
+                            ]
+                                .filter(Boolean)
+                                .join(" ");
+
+                            return `
+                <div class="${rowClass}">
+                  <span class="name">${row.name}${isSelected ? " · dipilih" : ""}</span>
+                  <div class="bartrack" title="${row.name}: ${formatMetricValue(value, metric)}">
+                    <div class="barfill" style="width:${widthPct}%"></div>
+                  </div>
+                  <span class="value">${formatMetricValue(value, metric)}</span>
+                </div>
+              `;
+                        })
+                        .join("");
+
+                    $(axisId).innerHTML = [0, scale / 2, scale]
+                        .map((tick) => {
+                            const label =
+                                metric === "tpt"
+                                    ? `${tick.toLocaleString("id-ID", { maximumFractionDigits: 1 })}%`
+                                    : formatNumber(tick);
+                            return `<span>${label}</span>`;
+                        })
+                        .join("");
+                }
+
+                function renderEducation() {
+                    const dim = $("dim").value;
+                    const metric = state.edMetric;
+                    const rows = DATA.map((d) => ({
+                        name: d.label,
+                        ...d[dim],
+                    }));
+
+                    if ($("sort").value === "tertinggi") {
+                        rows.sort(
+                            (a, b) =>
+                                getMetricValue(b, metric) -
+                                getMetricValue(a, metric),
+                        );
+                    }
+
+                    renderMiniStats("ed-minis", sumRows(rows));
+                    renderBarChart(
+                        "ed-chart",
+                        "ed-axis",
+                        rows,
+                        metric,
+                        SCALES.ed[metric],
+                    );
+
+                    const top = rows.reduce((best, curr) =>
+                        getMetricValue(best, metric) >=
+                        getMetricValue(curr, metric)
+                            ? best
+                            : curr,
+                    );
+                    const unit = metric === "tpt" ? "" : " orang";
+                    $("ed-note").textContent =
+                        `Pada kelompok ${DIMENSION_LABELS[dim]}, ${METRIC_PROSE[metric]} tertinggi terdapat pada ${top.name}: ${formatMetricValue(getMetricValue(top, metric), metric)}${unit}.`;
+                }
+
+                function renderKabupaten() {
+                    const selectedId = $("kab-select").value;
+                    const metric = state.kabMetric;
+                    const rows = [...KAB_DATA].sort(
+                        (a, b) =>
+                            getMetricValue(b, metric) -
+                            getMetricValue(a, metric),
+                    );
+                    const selected = KAB_DATA.find((d) => d.id === selectedId);
+
+                    renderMiniStats("kab-minis", selected || sumRows(rows));
+                    renderBarChart(
+                        "kab-chart",
+                        "kab-axis",
+                        rows,
+                        metric,
+                        SCALES.kab[metric],
+                        selectedId,
+                    );
+
+                    if (selected) {
+                        $("kab-note").textContent =
+                            `${selected.name} (estimasi): ${formatNumber(selected.bekerja)} bekerja, ${formatNumber(selected.pengangguran)} menganggur; TPT ${formatPercent(calcTpt(selected))}.`;
+                    } else {
+                        const top = rows[0];
+                        const unit = metric === "tpt" ? "" : " orang";
+                        $("kab-note").textContent =
+                            `Dalam estimasi ini, ${top.name} memiliki ${METRIC_PROSE[metric]} tertinggi: ${formatMetricValue(getMetricValue(top, metric), metric)}${unit}.`;
+                    }
+                }
+
+                function renderCompareCard(containerId, groups, labels, note) {
+                    const rows = groups.map((group) =>
+                        sumRows(DATA.map((d) => d[group])),
+                    );
+                    const shares = rows.map(
+                        (row) => (100 * row.ak) / totalAll.ak,
+                    );
+
+                    $(containerId).innerHTML = `
+            <div class="split" role="img" aria-label="${labels[0]} ${formatOneDecimal(shares[0])}, ${labels[1]} ${formatOneDecimal(shares[1])}">
+              <div style="width:${shares[0]}%"></div>
+              <div style="width:${shares[1]}%"></div>
+            </div>
+            <div class="splitlabels">
+              <span>${labels[0]} · ${formatOneDecimal(shares[0])}</span>
+              <span>${labels[1]} · ${formatOneDecimal(shares[1])}</span>
+            </div>
+            <div class="compare">
+              ${rows
+                  .map(
+                      (row, index) => `
+                  <div class="comparebox">
+                    <div class="tag">${labels[index]}</div>
+                    <strong>${formatPercent(calcTpt(row))}</strong>
+                    <small>Tingkat Pengangguran Terbuka</small>
+                    <div class="detail">
+                      <small>${formatNumber(row.ak)} angkatan kerja</small>
+                      <small>${formatNumber(row.bekerja)} bekerja</small>
+                      <small>${formatNumber(row.pengangguran)} menganggur</small>
+                    </div>
+                  </div>
+                `,
+                  )
+                  .join("")}
+            </div>
+            <div class="caption">${note}</div>
+          `;
+                }
+
+                function renderInfographicPeople() {
+                    $("people").innerHTML = Array.from(
+                        { length: 100 },
+                        (_, i) =>
+                            `<span class="person ${i >= 97 ? "other" : ""}" aria-hidden="true"></span>`,
+                    ).join("");
+                }
+
+                function getTableRows() {
+                    const group = $("table-select").value;
+                    return group === "kab"
+                        ? KAB_DATA
+                        : DATA.map((d) => ({ name: d.label, ...d[group] }));
+                }
+
+                function renderDataTable() {
+                    const rows = getTableRows();
+                    $("first-th").textContent =
+                        $("table-select").value === "kab"
+                            ? "Kabupaten (estimasi)"
+                            : "Pendidikan";
+
+                    const buildCells = (row) => `
+            <td>${formatNumber(row.ak)}</td>
+            <td>${formatNumber(row.bekerja)}</td>
+            <td>${formatNumber(row.pengangguran)}</td>
+            <td>${formatPercent(calcTpt(row))}</td>
+          `;
+
+                    $("table-body").innerHTML = rows
+                        .map(
+                            (row) =>
+                                `<tr><td>${row.name}</td>${buildCells(row)}</tr>`,
+                        )
+                        .join("");
+
+                    $("table-foot").innerHTML =
+                        `<tr><td>Total</td>${buildCells(sumRows(rows))}</tr>`;
+                }
+
+                // === 5. Ekspor CSV & Event Listeners ===
+                function escapeCsvCell(value) {
+                    const str = String(value);
+                    return /[;"\r\n]/.test(str)
+                        ? `"${str.replace(/"/g, '""')}"`
+                        : str;
+                }
+
+                function exportCsv() {
+                    const rows = getTableRows();
+                    const allRows = [
+                        ...rows,
+                        { name: "Total", ...sumRows(rows) },
+                    ];
+                    const group = $("table-select").value;
+
+                    const header =
+                        "Kelompok;Kategori;Angkatan kerja;Bekerja;Pengangguran;TPT (%)";
+                    const body = allRows.map((row) =>
+                        [
+                            group,
+                            row.name,
+                            row.ak,
+                            row.bekerja,
+                            row.pengangguran,
+                            calcTpt(row).toFixed(2).replace(".", ","),
+                        ]
+                            .map(escapeCsvCell)
+                            .join(";"),
+                    );
+
+                    const csvContent =
+                        "\ufeff" + [header, ...body].join("\r\n");
+                    const url = URL.createObjectURL(
+                        new Blob([csvContent], {
+                            type: "text/csv;charset=utf-8",
+                        }),
+                    );
+
+                    const link = document.createElement("a");
+                    link.href = url;
+                    link.download = `ketenagakerjaan_sulbar_2026_${group}${group === "kab" ? "_estimasi" : ""}.csv`;
+                    link.click();
+                    setTimeout(() => URL.revokeObjectURL(url), 1000);
+                }
+
+                function bindNavigation() {
+                    const links = Array.from(
+                        document.querySelectorAll(".nav a"),
+                    );
+                    const setActive = (targetLink) => {
+                        links.forEach((link) =>
+                            link.classList.toggle(
+                                "active",
+                                link === targetLink,
+                            ),
+                        );
+                    };
+
+                    links.forEach((link) => {
+                        link.addEventListener("click", () => setActive(link));
+                    });
+
+                    if (!("IntersectionObserver" in window)) return;
+
+                    const sections = links
+                        .map((link) => ({
+                            link,
+                            el: document.querySelector(
+                                link.getAttribute("href"),
+                            ),
+                        }))
+                        .filter((item) => item.el);
+
+                    const observer = new IntersectionObserver(
+                        (entries) => {
+                            const visible = entries.find(
+                                (entry) => entry.isIntersecting,
+                            );
+                            if (!visible) return;
+                            const match = sections.find(
+                                (item) => item.el === visible.target,
+                            );
+                            if (match) setActive(match.link);
+                        },
+                        { rootMargin: "-20% 0px -65% 0px" },
+                    );
+
+                    sections.forEach((item) => observer.observe(item.el));
+                }
+
+                function init() {
+                    initIcons();
+
+                    $("kab-select").insertAdjacentHTML(
+                        "beforeend",
+                        KAB_DATA.map(
+                            (d) => `<option value="${d.id}">${d.name}</option>`,
+                        ).join(""),
+                    );
+
+                    createTabs(
+                        "ed-tabs",
+                        () => state.edMetric,
+                        (val) => {
+                            state.edMetric = val;
+                        },
+                        renderEducation,
+                    );
+
+                    createTabs(
+                        "kab-tabs",
+                        () => state.kabMetric,
+                        (val) => {
+                            state.kabMetric = val;
+                        },
+                        renderKabupaten,
+                    );
+
+                    $("dim").addEventListener("change", renderEducation);
+                    $("sort").addEventListener("change", renderEducation);
+                    $("kab-select").addEventListener("change", renderKabupaten);
+                    $("table-select").addEventListener(
+                        "change",
+                        renderDataTable,
+                    );
+                    $("csv").addEventListener("click", exportCsv);
+
+                    $("theme").addEventListener("click", () => {
+                        const isDark =
+                            document.documentElement.dataset.theme !== "dark";
+                        document.documentElement.dataset.theme = isDark
+                            ? "dark"
+                            : "light";
+                        $("theme").setAttribute("aria-pressed", String(isDark));
+                        $("theme").querySelector("span").textContent = isDark
+                            ? "Mode terang"
+                            : "Mode gelap";
+                    });
+
+                    $("print").addEventListener("click", () => window.print());
+
+                    const posterDialog = $("poster-dialog");
+                    const openPoster = () => {
+                        if (posterDialog?.showModal) {
+                            posterDialog.showModal();
+                        }
+                    };
+                    $("poster-trigger")?.addEventListener("click", openPoster);
+                    $("poster-zoom-btn")?.addEventListener("click", openPoster);
+                    $("poster-close-btn")?.addEventListener("click", () =>
+                        posterDialog?.close(),
+                    );
+                    posterDialog?.addEventListener("click", (event) => {
+                        if (event.target === posterDialog) {
+                            posterDialog.close();
+                        }
+                    });
+
+                    bindNavigation();
+                    renderInfographicPeople();
+
+                    renderCompareCard(
+                        "region-compare",
+                        ["desa", "kota"],
+                        ["Perdesaan", "Perkotaan"],
+                        "74,6% angkatan kerja tinggal di perdesaan. Namun TPT perkotaan sekitar 1,85 kali TPT perdesaan.",
+                    );
+
+                    renderCompareCard(
+                        "gender-compare",
+                        ["laki", "perempuan"],
+                        ["Laki-laki", "Perempuan"],
+                        "Pada jenjang diploma dan universitas, angkatan kerja perempuan (67.384 orang) lebih banyak daripada laki-laki (51.174 orang).",
+                    );
+
+                    renderEducation();
+                    renderKabupaten();
+                    renderDataTable();
+                }
+
+                init();
+            })();
+        </script>
+    </body>
+</html>
